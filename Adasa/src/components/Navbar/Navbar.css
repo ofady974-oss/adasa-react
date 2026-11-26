@@ -1,0 +1,67 @@
+nav {
+    background-color: #0A0A0A;
+    max-width: 100% !important;
+}
+
+.text-orange {
+    color: #D47308;
+}
+
+.bg-orange {
+    background-color: #FB5600 !important;
+}
+
+.text-neutral {
+    color: #a1a1a1;
+}
+
+.Logo {
+    width: 48px;
+    height: 48px;
+    transition: 0.3s;
+}
+
+.navLogo:hover img {
+    transform: scale(1.1);
+}
+
+.navButtons {
+    background-color: #161616;
+}
+
+.navButtons a {
+    transition: 0.3s
+}
+
+.navButtons a:hover {
+    color: white;
+}
+
+.searchBtn {
+    height: 45px;
+    width: 45px;
+    border-radius: 13px !important;
+}
+
+.searchBtn:hover {
+    border: 1px #262626 solid !important;
+    color: #FB5600 !important;
+}
+
+.readBtn {
+    transition: 0.3s !important;
+}
+
+.readBtn:hover {
+    transform: translateY(-3px);
+}
+
+nav .active {
+    background-color: #FB5600;
+    color: white !important;
+}
+
+nav .navMobile .active {
+    background-color: #2E1E14;
+    color: #FF6900 !important;
+}

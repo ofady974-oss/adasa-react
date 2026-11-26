@@ -1,0 +1,20 @@
+@font-face {
+    font-family: 'Tajawal';
+    src: url("./assets/Tajawal/Tajawal-Regular.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+::selection {
+    background-color: #F97316;
+    color: white;
+}
+
+
+
+
+
+
+body {
+    font-family: 'Tajawal', sans-serif;
+}

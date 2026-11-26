@@ -1,0 +1,59 @@
+#home {
+    background-image:
+        repeating-linear-gradient(to right,
+            rgba(255, 255, 255, 0.05) 0,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px,
+            transparent 64px),
+        repeating-linear-gradient(to bottom,
+            rgba(255, 255, 255, 0.05) 0,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px,
+            transparent 64px);
+    background-color: #0a0a0a;
+}
+
+#home .container {
+    min-height: 91vh;
+}
+
+.greeting {
+    background-color: rgba(249, 115, 22, 0.1);
+    border: #63320E 2px solid;
+    margin-bottom: 32px;
+    display: inline-block;
+}
+
+.discover-text {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 60px;
+}
+
+#home .discover-btn {
+    transition: 0.2s;
+}
+
+#home .discover-btn:hover {
+    gap: 10px !important;
+    padding: 16px 24px 16px 18px !important;
+    transform: translateY(-3px);
+}
+
+#home .more-btn {
+    transition: 0.3s;
+}
+
+#home .more-btn:hover {
+    color: #F97316 !important;
+    background-color: rgba(249, 115, 22, 0.1) !important;
+    border: 2px solid #74390F !important;
+}
+
+.metric-card {
+    transition: 0.2s;
+}
+
+.metric-card:hover {
+    transform: scale(1.06);
+}

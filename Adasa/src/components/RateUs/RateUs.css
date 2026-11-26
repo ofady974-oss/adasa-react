@@ -1,0 +1,28 @@
+#RateUs {
+    background-color: #111111;
+}
+
+.rateBorder {
+    height: 30px;
+    width: 5px;
+    background-color: #FD8A00;
+    border-radius: 10px;
+}
+
+.RateUs-Cards {
+    width: 80%;
+}
+
+.RateUs-card,
+.RateUs-card h3 {
+    transition: 0.2s;
+}
+
+
+.RateUs-card .inner:hover {
+    background-color: #2D2114 !important;
+}
+
+.RateUs-card .inner:hover h3 {
+    color: #FF6900 !important;
+}

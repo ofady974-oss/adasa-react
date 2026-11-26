@@ -1,0 +1,68 @@
+/* sm 576px -->      */
+@media screen and (min-width:576px) {}
+
+/* md 768px  -->    */
+@media screen and (min-width:768px) {
+    .discover-text {
+        font-size: 60px;
+        line-height: 75px;
+    }
+
+    .articles-name {
+        font-size: 48px;
+        line-height: 60px;
+    }
+
+    .articles-card .card-name {
+        font-size: 30px !important;
+    }
+
+    .subscriptionInput {
+        width: 50% !important;
+    }
+
+    .articles-card-height {
+        height: auto !important;
+        background-size: cover !important;
+    }
+
+    .BlogDetailedP {
+        font-size: 18px !important;
+    }
+}
+
+/* lg 992px  -->       */
+@media screen and (min-width:992px) {
+    .discover-text {
+        font-size: 72px;
+        line-height: 90px;
+    }
+
+    .articles-name {
+        font-size: 60px;
+        line-height: 75px;
+    }
+
+    .about-statics {
+        width: 75% !important;
+    }
+}
+
+/* xl 1200px  -->       */
+@media screen and (min-width:1200px) {
+    .BlogDetailedPhoto {
+        height: auto !important;
+    }
+
+    .DetailedAbout h1 {
+        width: 75%;
+    }
+}
+
+.BlogDetailedPhoto {
+    height: 100%;
+}
+
+.articles-card-height {
+    height: 300px;
+}

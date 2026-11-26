@@ -1,0 +1,41 @@
+#filterationCards {
+    background-color: #0A0A0A;
+}
+
+.search-icon {
+    right: 86%;
+}
+
+#filterationCards .active {
+    background-color: #FF6200 !important;
+    color: white !important;
+}
+
+ul li button {
+    padding: 8px 12px;
+    white-space: nowrap;
+}
+
+.displayBtns button.active {
+    background-color: #FF6200;
+    border: none;
+    color: white !important;
+}
+
+#filterationCards .filteration {
+    top: 9%;
+    background-color: #0A0A0A;
+    backdrop-filter: blur(24px);
+}
+
+.w-fit-content {
+    width: fit-content !important;
+}
+
+.wsnowrap {
+    white-space: nowrap;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}

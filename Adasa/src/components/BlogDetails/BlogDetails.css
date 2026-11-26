@@ -1,0 +1,102 @@
+.DetailsPhoto {
+    height: 60vh;
+}
+
+
+.DetailsPhoto::before {
+    content: '';
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), black);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.DetailsPath {
+    right: 5%;
+    top: 5%;
+    background: rgba(30, 30, 30, 0.4);
+    backdrop-filter: blur(10px);
+}
+
+.DetailsPath a {
+    transition: 0.3s;
+}
+
+.DetailsPath a:hover {
+    color: white !important;
+}
+
+.DetailedAbout {
+    right: 5%;
+    top: 30%;
+}
+
+.size-8 {
+    width: 80px;
+    height: 80px;
+}
+
+.size-35 {
+    width: 35px !important;
+    height: 35px !important;
+}
+
+.Detailed-article-content-icon,
+.discover-card .inner,
+.Detailed-p,
+.tags-icon {
+    background-color: #29190F;
+    border: 2px solid #462408;
+}
+
+.discover-icon {
+    background-color: #4C2407;
+    width: 55px;
+    height: 55px;
+}
+
+.Detailed-sidebar {
+    height: fit-content;
+    top: 10%;
+}
+
+.detailed-topic-icon {
+    background-color: #29190F;
+}
+
+.shareDetailed {
+    cursor: pointer;
+}
+
+.size-55 {
+    width: 55px;
+    height: 55px;
+}
+
+.scroll-mt-5 {
+    scroll-margin-top: 100px;
+}
+
+.contentIncludedTopic,
+.contentIncludedTopic span,
+.contentIncludedTopicIcon {
+    transition: 0.3s;
+}
+
+.contentIncludedTopic:hover {
+    background-color: #1F1714 !important;
+}
+
+.contentIncludedTopic:hover span {
+    color: #DC5A03 !important;
+}
+
+.contentIncludedTopic:hover .contentIncludedTopicIcon {
+    background-color: #341D0E !important;
+}
+
+.BlogDetailedPhoto {
+    object-fit: cover;
+}

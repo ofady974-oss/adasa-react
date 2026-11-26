@@ -1,0 +1,14 @@
+.contactUsBtn,
+.exploreOurPage {
+    transition: 0.5s;
+}
+
+.contactUsBtn:hover {
+    transform: translateY(-3px);
+}
+
+
+.exploreOurPage:hover {
+    background-color: white !important;
+    color: black !important;
+}

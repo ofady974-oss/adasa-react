@@ -1,0 +1,40 @@
+#OurTeam {
+    background-color: #0A0A0A;
+}
+
+.OurTeamCard .inner {
+    background-color: #161616;
+}
+
+.size-100 {
+    width: 100px;
+    height: 100px;
+}
+
+.size-45 {
+    width: 45px;
+    height: 45px;
+}
+
+.size-2 {
+    width: 20px;
+    height: 20px;
+}
+
+.OurTeamCard .inner,
+.OurTeamCard .inner img {
+    transition: 0.3s;
+}
+
+.OurTeamCard .inner:hover {
+    border: 1px solid #5D2F0F !important;
+}
+
+.OurTeamCard .inner:hover img {
+    border: 4px solid #5D2F0F !important;
+}
+
+.author-img-icon {
+    bottom: 25%;
+    right: 5%;
+}

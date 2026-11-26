@@ -1,0 +1,23 @@
+#blog {
+    background-image:
+        repeating-linear-gradient(to right,
+            rgba(255, 255, 255, 0.05) 0,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px,
+            transparent 64px),
+        repeating-linear-gradient(to bottom,
+            rgba(255, 255, 255, 0.05) 0,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px,
+            transparent 64px);
+    background-color: #0a0a0a;
+}
+
+.blog-title {
+    border: 1px solid #6F350E;
+    background-color: #2E1A0B;
+}
+
+.blog-name {
+    font-size: 60px;
+}

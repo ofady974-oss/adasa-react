@@ -1,0 +1,22 @@
+#subscription {
+    background-color: #0A0A0A;
+}
+
+.subscription-icon {
+    width: 64px;
+    height: 64px;
+    background-color: #FF6100;
+}
+
+.subscription-images {
+    width: 30px;
+    height: 30px;
+}
+
+.subscriptionInput {
+    width: 100%;
+}
+
+.subscription-sub-modal {
+    white-space: nowrap;
+}

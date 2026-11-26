@@ -1,0 +1,62 @@
+footer {
+    background-color: #0A0A0A;
+}
+
+.footer-line {
+    width: 30px;
+    height: 2px;
+    background-color: #FC8D00;
+}
+
+footer a {
+    width: fit-content;
+    transition: 0.2s;
+}
+
+footer a:hover {
+    color: #FF6900 !important;
+}
+
+footer .footer-sec {
+    transform: translateX(5px);
+}
+
+footer .footer-sec:hover {
+    transform: translateX(0);
+}
+
+footer .footer-sec i {
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+footer .footer-sec:hover i {
+    opacity: 1;
+}
+
+footer .footer-social {
+    transition: 0.3s;
+    width: 40px;
+    height: 40px;
+}
+
+footer .footer-social i {
+    transition: 0.3s;
+}
+
+footer .footer-social:hover {
+    background-color: #FF6900 !important;
+    transform: scale(1.15) !important;
+}
+
+footer .footer-social:hover i {
+    color: white !important;
+}
+
+footer .sub-btn {
+    transition: 0.5s;
+}
+
+footer .sub-btn:hover {
+    transform: translateY(-3px);
+}
